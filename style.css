@@ -628,6 +628,7 @@ body::before {
     box-sizing: border-box;
 }
 
+/* MOBILE VIEW */
 @media (max-width: 600px) {
     .memory-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -636,6 +637,7 @@ body::before {
 }
 
 
+/* FEMININE PASTEL MEMORY GALLERY */
 
 .memory-card {
     background: linear-gradient(145deg, #fffaff, #f0f6ff);
@@ -728,6 +730,7 @@ body::before {
     content: "🎀";
 }
 
+/* LITTLE SCRAPBOOK DECORATIONS */
 
 .memory-photo::after {
     content: "♡  ✧";
@@ -759,6 +762,7 @@ body::before {
     }
 }
 
+/* OPENED LETTER DESIGN */
 
 .opened-letter {
     color: #263653;
@@ -802,6 +806,7 @@ body::before {
     margin-top: 15px;
 }
 
+/* ✉️ CUTE PASTEL LETTER ENVELOPES */
 
 .letters-grid {
     display: grid;
@@ -825,6 +830,7 @@ body::before {
     isolation: isolate;
 }
 
+/* Envelope flap */
 .letter-envelope::before {
     content: "";
     position: absolute;
@@ -923,3 +929,251 @@ body::before {
     box-shadow: 0 8px 20px rgba(145, 133, 185, 0.22);
 }
 
+/* Center the Birthday Celebration card */
+.dashboard-card[onclick="showSection('celebration')"] {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 320px;
+    justify-self: center;
+}
+
+/* ===== BIRTHDAY CELEBRATION ===== */
+
+.celebration-content {
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+    padding: 55px 20px;
+    text-align: center;
+    color: white;
+    background: radial-gradient(circle at top, #245b91, #07152e 75%);
+    border-radius: 18px;
+}
+
+.party-label {
+    color: #ffd84d;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.surprise-title {
+    color: #ffffff;
+    font-size: clamp(30px, 5vw, 55px);
+    text-shadow: 0 0 18px #168bd2;
+    margin: 15px 0;
+}
+
+.party-subtitle {
+    color: #dceBfa;
+    font-size: 18px;
+}
+
+.cake-frame {
+    width: min(380px, 90%);
+    margin: 35px auto;
+    padding: 15px;
+    background: rgba(255,255,255,0.10);
+    border: 2px solid #ffd84d;
+    border-radius: 25px;
+    box-shadow: 0 0 30px rgba(22,139,210,0.4);
+}
+
+.cake-frame img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.birthday-title {
+    color: #ffd84d;
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 25px 0 15px;
+}
+
+.birthday-message,
+.wish-message {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #eaf4ff;
+    font-size: 17px;
+}
+
+.wish-title {
+    color: #ffd84d;
+    margin-top: 35px;
+    font-size: 27px;
+}
+
+.celebrate-again {
+    margin-top: 25px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #ffd84d;
+    color: #07152e;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.celebrate-again:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #ffd84d;
+}
+
+
+#confetti-container {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 20;
+}
+
+.confetti-piece {
+    position: absolute;
+    display: block;
+    opacity: 1;
+    border-radius: 2px;
+    animation: confettiBurst 3.5s ease-out forwards;
+}
+
+@keyframes confettiBurst {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 1;
+    }
+
+    35% {
+        transform: translate(var(--x), var(--y)) rotate(360deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(
+            var(--x),
+            calc(var(--y) + 450px)
+        ) rotate(var(--rotation));
+        opacity: 0;
+    }
+}
+.dancing-animals {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 35px auto;
+}
+
+.animal-card {
+    width: 180px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    animation: animalBounce 1s ease-in-out infinite alternate;
+}
+
+.animal-card:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.animal-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    border: none;
+    background: transparent;
+}
+
+.animal-card p {
+    color: #ffd84d;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+@keyframes animalBounce {
+    from {
+        transform: translateY(0) rotate(-4deg);
+    }
+
+    to {
+        transform: translateY(-12px) rotate(4deg);
+    }
+}
+/* MAKE CELEBRATION TEXT READABLE */
+
+.celebration-content p {
+    color: #EAF4FF !important;
+}
+
+/* Dancing animal captions */
+.celebration-content .animal-card p {
+    color: #FFD84D !important;
+    font-weight: bold;
+}
+
+/* Birthday message spacing */
+.birthday-message,
+.wish-message {
+    color: #EAF4FF !important;
+    line-height: 1.8;
+}
+.number-candles {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    z-index: 5;
+    margin-top: -90px;
+}
+
+.number-candle {
+    position: relative;
+    display: inline-block;
+    font-size: 65px;
+    font-weight: bold;
+    color: #FFD84D;
+    text-shadow: 2px 2px 5px #333;
+    padding-top: 5px;
+}
+
+.flame {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 25px;
+    display: block;
+    opacity: 1;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.flame.flame-out {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px) scale(0);
+}
+
+.blow-button {
+    margin: 25px auto;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #FFD84D;
+    color: #07152E;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#wishReveal {
+    color: #EAF4FF;
+    font-size: 18px;
+    margin: 20px auto;
+}
