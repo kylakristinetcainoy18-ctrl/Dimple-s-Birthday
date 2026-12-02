@@ -149,7 +149,7 @@ Pambawi na nako ni sa tanan nimong gibuhat para sa akoa. Kani lang sa kay pobre 
 
 Let's stop here kay basin ma-speechless na imong friend. Basta remember, naa ra ko always diri.
 
-Love you, My Kabayoooo! 💗
+Love you, My Kabayoooo, My bestie(if u okie withat😅)! 💗
 
 From your Donkey slash idol 😎😝 slash Asawa ni Jeonghan
 
