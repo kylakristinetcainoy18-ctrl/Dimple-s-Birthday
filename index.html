@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -57,6 +58,7 @@
 </main>
 
 
+<!-- BIRTHDAY WELCOME PAGE -->
 
 <section class="birthday-page" id="birthdayPage">
 
@@ -152,6 +154,15 @@
 
         </div>
 
+        <div class="dashboard-card"
+             onclick="showSection('celebration')">
+
+            <span>🎂</span>
+            <h2>Birthday Celebration</h2>
+            <p>A little surprise just for you!</p>
+
+        </div>
+
     </div>
 
     <p class="footer">
@@ -182,6 +193,41 @@
     </button>
 
     <div id="sectionContent"></div>
+
+</section>
+
+<!-- BIRTHDAY CELEBRATION PAGE -->
+<section class="content-page" id="celebrationPage"
+         style="display: none;">
+
+    <div class="celebration-content">
+
+        <button onclick="backToDashboard()">
+            ← Back to Dashboard
+        </button>
+
+        <h1>HAPPY 20TH BIRTHDAY, HORSEY! 🎉</h1>
+
+        <p>Today is all about YOU! ♡</p>
+
+        <div id="confetti-container"></div>
+
+        <div class="birthday-cake">
+            🎂
+        </div>
+
+        <div class="dancing-cats">
+            🐱 💃 🐈 🕺 🐱
+        </div>
+
+        <h2>Make a wish! ✨</h2>
+
+        <p>
+            May your 20th year be filled with happiness,
+            love, laughter, and beautiful memories.
+        </p>
+
+    </div>
 
 </section>
 
