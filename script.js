@@ -1,5 +1,3 @@
-
-
 const letterData = [
     {
         title: "Random Day",
@@ -238,13 +236,12 @@ function showSection(section) {
         message = "Twenty little wishes for someone who deserves all the beautiful things in life.";
 
     }
+    else if (section === "celebration") {
 
-
-
-
-
-
-
+        title = "It's Your Special Day! 🎂";
+        message = "Today, the celebration is all about you!";
+ 
+    }
 
 if (section === "letters") {
 
@@ -426,6 +423,96 @@ fetch("https://script.google.com/macros/s/AKfycbye4qP_0lOPqGpWqaCQVq-o5vEA3qaskT
             `).join("")}
         </div>
     `;
+  
+
+} else if (section === "celebration") {
+
+    content.innerHTML = `
+        <div class="celebration-content">
+
+            <div id="confetti-container"></div>
+
+            <div class="party-label">✦ TODAY IS ALL ABOUT YOU ✦</div>
+
+            <h1 class="surprise-title">
+                SURPRISE, HORSEY! 🎉
+            </h1>
+
+            <p class="party-subtitle">
+                The wait is over... it's your special day! ♡
+            </p>
+
+            <div class="cake-frame" id="birthdayCake">
+
+    <img
+        src="https://news.virginia.edu/sites/default/files/Header_SF_20Something_JD%20%283%29.jpg"
+        alt="Birthday cake"
+    >
+
+    <div class="number-candles" id="numberCandles">
+        <span class="number-candle">
+            <span class="flame">🔥</span>2
+        </span>
+
+        <span class="number-candle">
+            <span class="flame">🔥</span>0
+        </span>
+    </div>
+
+</div>
+
+<button class="blow-button" onclick="blowCandles()">
+    🌬️ Blow the Candles!
+</button>
+
+<p id="wishReveal" style="display: none;">
+    Your wish is on its way! Happy 20th Birthday, Horsey! 💙
+</p>
+
+<div class="dancing-animals">
+
+    <div class="animal-card">
+        <img
+            src="https://media1.tenor.com/m/HSo-72fAGyUAAAAd/dancing-cat-happy-birthday.gif"
+            alt="Dancing birthday cat"
+        >
+        <p>LET'S GOOOO! 🥳</p>
+    </div>
+
+    <div class="animal-card">
+        <img
+            src="https://media1.tenor.com/m/w2TSkL9RcHcAAAAd/dancing-dog.gif"
+            alt="Dancing dog meme"
+        >
+        <p>PARTY TIME!! 🎉</p>
+    </div>
+
+</div>
+            <h2 class="birthday-title">
+                HAPPY 20TH BIRTHDAY! 💙
+            </h2>
+
+            <p class="birthday-message">
+                A new chapter, a new adventure, and another year
+                filled with beautiful things waiting for you.
+            </p>
+
+            <h2 class="wish-title">MAKE A WISH! ✨</h2>
+
+            <p class="wish-message">
+                May your twenties be as wonderful as the happiness
+                you bring to the people around you.
+            </p>
+
+            <button class="celebrate-again" onclick="launchConfetti()">
+                🎉 Celebrate Again!
+            </button>
+
+        </div>
+    `;
+
+    launchConfetti();
+
 
 } else {
 
@@ -546,6 +633,55 @@ function toggleMusic() {
         button.innerHTML = "♫ Play Music";
     }
 
+}
+
+function launchConfetti() {
+    const container = document.getElementById("confetti-container");
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    const colors = [
+        "#FFD84D", "#168BD2", "#FF69B4",
+        "#FFFFFF", "#8A5CFF", "#42D6A4",
+        "#FF7043"
+    ];
+
+    for (let i = 0; i < 120; i++) {
+        const piece = document.createElement("span");
+
+        piece.className = "confetti-piece";
+
+        piece.style.left = "50%";
+        piece.style.top = "35%";
+        piece.style.backgroundColor =
+            colors[Math.floor(Math.random() * colors.length)];
+
+        piece.style.setProperty("--x", (Math.random() * 900 - 450) + "px");
+        piece.style.setProperty("--y", (Math.random() * 350 - 175) + "px");
+        piece.style.setProperty("--rotation", (Math.random() * 1080) + "deg");
+        piece.style.animationDelay = (Math.random() * 0.5) + "s";
+
+        piece.style.width = (Math.random() * 8 + 5) + "px";
+        piece.style.height = (Math.random() * 14 + 7) + "px";
+
+        container.appendChild(piece);
+    }
+}
+function blowCandles() {
+    const flames = document.querySelectorAll(".flame");
+    const button = document.querySelector(".blow-button");
+    const message = document.getElementById("wishReveal");
+
+    flames.forEach(flame => {
+        flame.classList.add("flame-out");
+    });
+
+    button.style.display = "none";
+
+    setTimeout(() => {
+        message.style.display = "block";
+    }, 700);
 }
 
 
