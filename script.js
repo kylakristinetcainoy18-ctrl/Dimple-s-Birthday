@@ -149,9 +149,9 @@ Pambawi na nako ni sa tanan nimong gibuhat para sa akoa. Kani lang sa kay pobre 
 
 Let's stop here kay basin ma-speechless na imong friend. Basta remember, naa ra ko always diri.
 
-Love you, My Kabayoooo, My bestie(if u okie withat😅)! 💗
+Love you, My Kabayoooo, My bestie(if u okie withat😅, if not izzokay tho)! 💗
 
-From your Donkey slash idol 😎😝 slash Asawa ni Jeonghan😇
+From your Donkey slash idol 😎😝 slash Asawa ni Jeonghan
 
 P.S. Ako gihapon ang main asawa ni Opaw, okayieee??? Ayaw pag-ilog kay naa nay rightful owner. HAHAHAHAHAHA 😭`
     }
